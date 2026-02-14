@@ -1,0 +1,40 @@
+C:\Users\User\source\repos\UDP Chat\UDP Chat\bin\Release\net7.0-windows\UDP Chat.exe
+C:\Users\User\source\repos\UDP Chat\UDP Chat\bin\Release\net7.0-windows\UDP Chat.deps.json
+C:\Users\User\source\repos\UDP Chat\UDP Chat\bin\Release\net7.0-windows\UDP Chat.runtimeconfig.json
+C:\Users\User\source\repos\UDP Chat\UDP Chat\bin\Release\net7.0-windows\UDP Chat.dll
+C:\Users\User\source\repos\UDP Chat\UDP Chat\bin\Release\net7.0-windows\UDP Chat.pdb
+C:\Users\User\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\MainWindow.g.cs
+C:\Users\User\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\App.g.cs
+C:\Users\User\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat_MarkupCompile.cache
+C:\Users\User\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat_MarkupCompile.lref
+C:\Users\User\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\MainWindow.baml
+C:\Users\User\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat.g.resources
+C:\Users\User\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat.AssemblyInfo.cs
+C:\Users\User\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat.dll
+C:\Users\User\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\refint\UDP Chat.dll
+C:\Users\User\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat.pdb
+C:\Users\User\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat.genruntimeconfig.cache
+C:\Users\User\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\ref\UDP Chat.dll
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\bin\Release\net7.0-windows\UDP Chat.exe
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\bin\Release\net7.0-windows\UDP Chat.deps.json
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\bin\Release\net7.0-windows\UDP Chat.runtimeconfig.json
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\bin\Release\net7.0-windows\UDP Chat.dll
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\bin\Release\net7.0-windows\UDP Chat.pdb
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\MainWindow.g.cs
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\App.g.cs
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat_MarkupCompile.cache
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat_MarkupCompile.lref
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\MainWindow.baml
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat.g.resources
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat.AssemblyInfoInputs.cache
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat.AssemblyInfo.cs
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat.csproj.CoreCompileInputs.cache
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat.dll
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\refint\UDP Chat.dll
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat.pdb
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\UDP Chat.genruntimeconfig.cache
+C:\Users\Nout\source\repos\UDP Chat\UDP Chat\obj\Release\net7.0-windows\ref\UDP Chat.dll
